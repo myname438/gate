@@ -3,4 +3,10 @@
 # 已剔除 104.26.10.39（当轮 0/4，超时 20s）。
 # 重新测：python tools/probe_edges_local.py --write
 # 只想换一批（比如本机优选工具刚测出来的）：python tools/probe_edges_local.py --clipboard --no-probe --write
-cfoo.myname438.us.ci
+104.20.21.41:443
+52.76.68.185:443
+1162.159.160.121:443
+162.159.146.107:443
+139.180.159.58:443
+5.223.51.84:443
+162.159.160.118:443
